@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zohub Lyrics</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #0f0f0f;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1DB954, #1ed760);
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* MENU ICON */
+        .menu-icon {
+            font-size: 28px;
+            padding: 15px;
+            cursor: pointer;
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            z-index: 1000;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            position: fixed;
+            left: -220px;
+            top: 0;
+            width: 220px;
+            height: 100%;
+            background: #181818;
+            padding-top: 60px;
+            transition: 0.3s;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background: #1DB954;
+        }
+
+        .search {
+            text-align: center;
+            margin: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 60%;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .song {
+	    display: none;
+            background: #1e1e1e;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .song:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 15px #1DB954;
+        }
+
+        .song h2 {
+            color: #1DB954;
+        }
+
+        .artist {
+            color: #aaa;
+            margin-bottom: 10px;
+        }
+
+        .lyrics {
+            line-height: 0.9;
+            white-space: pre-line;
+        }
+
+        .about {
+            padding: 20px;
+            color: #bbb;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #777;
+        }
+	
+	@keyframes fadeIn {
+  from {opacity: 0; transform: translate(-50%, -60%);}
+  to {opacity: 1; transform: translate(-50%, -50%);}
+}
+	
+    </style>
+</head>
+
+<body>
+
+<!-- ☰ MENU BUTTON -->
+<div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <a href="#home">Home</a>
+    <a href="#songs">Songs</a>
+    <a href="#about">About</a>
+</div>
+
+<header id="home" style="position:relative; text-align:center; padding:20px;">
+
+🎵 Zohub Lyrics 🎵
+
+<button onclick="openLogin()" style="
+position:absolute;
+right:20px;
+top:50%;
+transform:translateY(-50%);
+padding:8px 15px;
+border:none;
+border-radius:20px;
+background:#0f0f0f;
+color:#1DB954;
+font-weight:bold;
+cursor:pointer;">
+Login
+</button>
+
+</header>
+
+<div class="search">
+    <input type="text" id="searchInput" onkeyup="searchSong()" placeholder="Search song or artist...">
+</div>
+
+<div class="container" id="songs">
+
+    <div class="song" data-title="a tawk a tawk" data-artist="Lilzo">
+      
+    <h2>A Tawk A Tawk</h2>
+    <div class="artist">
+         Phuahtu:Lilzo (Hruaitea)<br>
+	 Satu:Lilzo
+    </div>
+       
+ <div class="lyrics">
+Amak ngei mei aw ana asin,<br>
+ka tuar an vanpui a chim<br>
+I tan ti in hun leh ni ka hmang asin<br><br>
+
+Daikai ila hmangaihna tuifawn<br>
+Hman tangkaina awm lo ka no lo tiraw i hluihlawn<br>
+Ka ngaichang reng thin a ilo phone<br>
+ka hmangaih che, ka hmangaih che<br>
+I phur zo si ka zunzamah i cham<br>
+reng thai han chang teh se la aw<br><br>
+
+Lengdang min chhaisan lai khan<br>
+rinawm in ka in serh reng asin i tan<br>
+Hmangaihna vangin ka tuar mai a<br>
+in kawt kai a tei tei a<br>
+I kawppui nen a hmuh reng mai che kha<br>
+mi pakhat tawrh atan chuan i hria tiraw<br>
+Ka la nghak ang che ka kiang<br>
+ang e ka ti mai mai dawn lo<br>
+Kiansan mai che ka tum si lo min<br>
+hrilh ve la nuimawi i phurrit<br><br>
+
+Thudik i lak a chhuak<br>
+luah khat la ka nun ruak<br>
+Thlak danglam vek i ni asin ka khawvel<br>
+I hre tawh lo em ni rinawmin<br>
+aw ti a i haider zawk nang<br>
+in min phatsan leh mai si<br>
+Dai ngai loh ram dai a zai ngai loh dan a zai<br>
+I mangtha ta a i bye bye kha<br>
+par i thliak mi dang i biak<br>
+ka phal lo, ka phal lo<br><br>
+
+Buizoa iang in zai thiam lo mah ila ka<br>
+duh na che ka au chhuah pui fo asin<br>
+Chalthang iang in ral karah<br>
+vengtu nei lo mah ila<br>
+I bo reng hlau in i hnung ka zui fan a<br>
+Sal ni si lo in i bawi ah min siam ta a<br>
+Tanin ni silo in i zunah ka tang ta anih hi<br><br>
+
+Van arsi a changin an in di rial a<br>
+Hrangchhuana leh chawngmawii<br>
+Keini zawng hringmi ramah pawh lungengin<br>
+rilru sengin leng leng leng
+    </div>
+
+</div>
+
+   <div class="song" data-title="thinglung a thlir zawk thin" data-artist="vanlalsailoa">
+
+    <h2>Thinglung a Thlir Zawk Thin</h2>
+
+    <div class="artist">
+        Phuahtu: Vanlalsailoa<br>
+        Satu: Vanlalsailoa
+    </div>
+
+    <div class="lyrics">
+Aw..e..ei..e...hei hian i inhnem ang<br>
+Aw e..ei...e...hei hian a chhawk ang che<br><br>
+
+Kan taksa a mawi thei e<br>
+Kan hmel lan dan zawng zawng pawh<br>
+Kan silh leh fen zawngte hian<br>
+Rual zawng a khum thei e<br><br>
+
+Mahse, hei hi hria la<br>
+Chhungril lam en thin tu khan<br>
+I nun a ngaihhlut lai ber<br>
+Thinlung a thlir zawk thin e<br><br>
+
+Neih rosum leh pai zawngah<br>
+Rual pawh kan pawl pha lo thei<br>
+Mahse, hei hi dawn teh<br>
+I thlarau a hausa e<br><br>
+
+MMmmm, hei hi hria la<br>
+Chhungril lam en thin tu khan<br>
+I nuna ngaihhlut lai ber<br>
+Thinlung a thlir zawk thin e<br><br>
+
+Tam tak kan ching, tlemte kan seng leh thin<br>
+Lungawina kim hmu zo reng an awm silo<br>
+Duhsam aia tam pawh nei mah sela<br>
+An thla reng a muang theilo<br>
+Krista an nei silo<br><br>
+
+Awle, hei hi hria la<br>
+Chhungril lam en thin tu khan<br>
+I nun a ngaihhlut lai ber<br>
+Thinlung a thlir zawk thin e<br><br>
+
+Thlamuanna Krista chu<br>
+Au in lo zawng zel la<br>
+I nun a ngaihhlut lai ber<br>
+I thinlung kha hlan ang che<br>
+I thinlung kha hlan rawh le
+    </div>
+
+</div>
+
+   <div class="song" data-title="i belh pawn" data-artist="josephine jojo">
+
+    <h2>I Belh Pawn</h2>
+
+    <div class="artist">
+        Phuahtu: Opa (Tribal Power)<br>
+        Satu: Josephine (Jojo)
+    </div>
+
+    <div class="lyrics">
+Zawlkhaw tleitir mengmawiin thinlai a luah leh thin<br>
+Kumsul tam pawh vei mahse<br><br>
+
+I sakhmel a'n dartui ang a luang bik em ni le?<br>
+Nge i zunzam ka phur sual?<br><br>
+
+Chhailai di in runsang kai ve maw<br>
+Biahthudi hrilh rem silo<br><br>
+
+Ka demlo che, bahsam mawi mengmawii<br>
+Chhailai di tang i belh pawn<br><br>
+
+Mahse, khiang han awi an zawng ka phal thei bik silo<br>
+Zawlkhaw zau ti mawi an<br><br>
+
+Chutin lo vul zual zelin thiamna run ti mawi an<br>
+Lengzawng te lawm ve nan
+    </div>
+
+</div>
+
+   <div class="song" data-title="thal hnah ro tla" data-artist="it-is-peka">
+
+      <h2>Thal Hnah Ro Tla</h2>
+      <div class="artist">
+          Phuahtu: It-is-Peka<br>
+          Satu: Ruatpuii
+    </div>
+
+    <div class="lyrics">
+Thal hnah ro tla leh saron par vul hian lung min len e,<br>
+Hmangaihna nei, hmangaihtu tawng lo hian luaithli ka nul;<br>
+
+I zuna uai hi, fur, nipui, thlasik, favang,<br>
+Kawla'n a lo inherchhuah paw'n bansan hian ka inring lo,<br>
+I zuna uai hi, fur, nipui, thlasik, favang,<br>
+Kawla'n a lo inherchhuah paw'n bansan hian ka inring lo.<br>
+
+Hmangaihna hla mawi sain, I tan ka rawn hlan e, ka rawn hlan e,<br>
+Leng dang biah zai chhawn lo vin, I tan ka en liam e, ka vui liam e.<br>
+
+Hmangaihna hla mawi sain, I tan ka rawn hlan e, ka rawn hlan e,<br>
+Leng dang biah zai chhawn lo vin, I tan ka en liam e, ka vui liam e.<br>
+
+I zuna uai hi, fur, nipui, thlasik, favang,<br>
+Kawla'n a lo inherchhuah paw'n bansan hian ka inring lo,<br>
+Leng dang biah zai chhawn lo vin, I tan ka en liam e, ka vui liam e.
+
+</div>
+
+ </div>
+
+    <div class="song" data-title="duati" data-artist="lilzo">
+
+    <h2>Duati</h2>
+
+    <div class="artist">
+        Artist: Lilzo
+	 Phuahtu:Lilzo (Hruaitea)<br>
+	 Satu:Lilzo
+
+    </div>
+
+zaleng zawng zing a hmeltha<br>
+nang ngei hi i ni ka di hmeltha<br>
+kawpte in d rial in kan thlir thin chawrhthal<br>
+parmawi zinga mawi ber ka thliah nang che d hmeltha<br>
+nun nem, i thalng ve si lo a dinhmun tha<br><br>
+
+a duhawm na leh a chetzia in ka thinlung a luah, hawrawp<br>
+puitling a ko ngam lovin duati tih in a hming ka vauh<br>
+a kimtlang mawi tak chu thaim loh tak in thu in ka phuah<br>
+tlangval zawng zawngte lenluha an chakna an inluah<br>
+ka meh phah hial a ngai pawimoh si a, ka sam zuah<br>
+a ngil ni a mawi, a hmeltha langtlang zel vanga in ngaihthlawm<br>
+na hi lawm an dah saan nula rinna zawng a manhla<br>
+ka nghahlel thin vaui a zan<br><br>
+
+zingkar chuan a hmelthat na a hliah lo<br>
+peih lo tak in ka tho, hmuh hman a nih tak in<br>
+a zing tlan nitin hian dam chhung deih a ka tang in a chhuak<br>
+a aw phawi chu ka ngahk ran a nuate lem pawm pawh<br>
+hmngaih vang hian ka thik nitin a hawiher leh a<br>
+kechheh mawi tak hi ka chik sawiselna tur reng a awm lo<br>
+biaktur a pui an tam ani zawng a in daih lo<br>
+lo hawi leh teh vawi khat a vawi khat min lo ko<br>
+duhthusam atthlak a van lo ho kan chhungte nghahlel<br>
+kan chhungkua i lo bo zawhna ka zwt che min chhang teh<br>
+khawvel rohlu hi ka tiam lo che keimah attang chhuak hmangaihna<br>
+zahngaihna, ngilneihna leh khawngiahna min nghak fan la ka pe<br>
+ang che, nun hlimna engtiang khawp a sang nge nih min rinna<br>
+i zun phur zo lova ka over luat min chhuahpui roh<br>
+ka hre love enge i huat hmangaihna hi nge ka hrai nge i puak<br>
+lengdang sirah hnawl in ruahman na nena hmalam hun thlirin<br><br>
+
+a tak ram thleng turin ka tan enge tih hmabak<br>
+ka thentir lovang thenkhat in an nupui te an mak<br>
+a tha lo zahpah nei lova run an zun an lak<br>
+i tan rinnawm turin min at chilh lo<br>
+ka paih thla ang... han ni thei la aw<br>
+ka aw ngei a ka auh phak<br>
+i hmanmoh vaui lo chuan min lo ngahk<br>
+i chhuahpui nih ve hrim hrim hi ka chak<br>
+dinhmun sang min pe ve la i ngaihzawn<br>
+buaina leh harsatna i tawh ni a i rawn<br>
+min nghakhlel tur ni la in ka lo hawng a<br>
+ruahsur leh nisa hnuai ah nihliap a i zawn<br><br>
+
+heti te hian khaikawm ila i tawnah vala lu a hai<br>
+fanau maltluan chawi dun pui tur a khuanu ruat<br>
+ka nakruh bo han ni la ka tan a pho<br>
+hmangaihna hi e ka hrai nge i puak<br>
+lengdang sirah hnawl in ruahman na nena hmalam hun thlir in<br><br>
+
+zaleng zawng zing a hmeltha<br>
+nang ngei hi i ni ka di hmeltha<br>
+kawpte in d rial in kan thlir thin chawrhthal<br>
+parmawi zinga mawi ber ka thliah nang che d hmeltha<br>
+nun nem, i thalng ve si lo a dinhmun tha   
+ </div>
+
+</div>
+
+<div class="song" data-title="chhingkhual di" data-artist="lalbuta duhlian">
+
+    <h2>Chhingkhual Di</h2>
+
+    <div class="artist">
+        Artist: Lalbuta Duhlian
+    </div>
+
+    <div class="lyrics">
+Tawnmang silo van angel ianga hmeltha<br>
+Ka tawng che chhingkhual runa'n<br>
+Enchimloh di sakhmel mawi<br>
+Ai ang a cham nghilh a har ngei<br><br>
+
+Awmnikham a in run lawi nuam mah ila<br>
+Then i tul si chhingkhual lenmawi<br>
+Biahthu tinkim hlan hma a<br>
+Samang then zawn hrilh ahai ngei<br><br>
+
+Chhailai di tangah beiin<br>
+Then loh thu di hrilh ang che maw<br>
+I parmawi tleidang tawna vul tur<br>
+Tuar i har ngei chhingkhual lenmawi<br><br>
+
+Guitar Solo<br><br>
+
+Kar lam hla in tawn loh ni sei mahse<br>
+I thar leh thin chhingkhual mengmawi<br>
+Khuarei hian hnem zovang maw!<br>
+I hlimthla mai chan reng hi zawng<br><br>
+
+Chhailai di tangah beiin<br>
+Then loh thu di hrilh ang che maw<br>
+I parmawi tleidang tawna vul tur<br>
+Tuar i har ngei chhingkhual lenmawi<br>
+Tuar i har ngei chhingkhual ngaihzual
+    </div>
+
+</div>
+
+    <div class="song" data-title="i tello chua" data-artist="gnat lalrinchhana">
+
+    <h2>I Tello Chua</h2>
+
+    <div class="artist">
+        Phuahtu: Henry MS Dawnga<br>
+        Satu: Gnat Lalrinchhana
+    </div>
+
+    <div class="lyrics">
+In vang khawpui laitualah, chhingkhual rawn changin, lungrunpui<br>
+Karah ka lo dawn ngai lo, nang nen ti ema hmangaihna<br><br>
+
+A rei lo em, kan hlimlai ni<br>
+Tunah erawh lenna tlang a dang leh si<br>
+Lung ka vai ruai e, i tel lo chuan<br>
+Aw, tleitir lenmawi<br><br>
+
+Zantiang chhawrthla eng hnuaiah<br>
+Ka dawn vawng vawng thin hlimlai ni<br>
+Duh te'n i tang bei lai za<br>
+Nghilhni awm thei hian ka mawi lo<br><br>
+
+Lenna tlang dang thin mahse<br>
+Min nghilh bik lo'ng che, lungrun<br>
+Nang nen biahthu kan hlan zawng<br>
+Vawng dun zel ang aw, kumtluangin
+    </div>
+
+</div>
+
+    <div class="song" data-title="sample song" data-artist="">
+        <h2>Sample Song</h2>
+        <div class="artist">By </div>
+        <div class="lyrics">
+Add lyrics here...<br>
+Line 2...<br>
+Line 3...
+        </div>
+    </div>
+
+</div>
+
+<div class="about" id="about">
+    <h2>About Zohub Lyrics</h2>
+    <p>
+        Welcome to Zohub Lyrics 🎵<br><br>
+        Zohub Lyrics is a platform where you can easily find and enjoy Mizo song lyrics. 
+        You can search your favorite songs or artists quickly using the search feature.
+        <br><br>
+        Our goal is to keep lyrics simple, clean, and accessible for everyone.
+        <br><br>
+        Thank you for visiting 💚
+    </p>
+</div>
+
+<footer>
+    © 2026 Zohub Lyrics
+</footer>
+
+<div id="loginBox" style="
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#181818;
+padding:25px;
+border-radius:15px;
+width:280px;
+text-align:center;
+animation: fadeIn 0.3s ease;
+">
+
+<h2 style="color:#1DB954;">Zohub Lyrics</h2>
+
+<p style="font-size:13px; color:#bbb;">
+Sign up or log in to your Zohub account.<br><br>
+By selecting one of the Account Creation Options below, you agree to Zohub Terms of Service and Privacy Policy.
+</p>
+
+<button style="
+width:100%;
+padding:10px;
+margin:6px 0;
+border:none;
+border-radius:20px;
+background:#3b5998;
+color:white;">
+Log in with Facebook
+</button>
+
+<button style="
+width:100%;
+padding:10px;
+margin:6px 0;
+border:none;
+border-radius:20px;
+background:#db4437;
+color:white;">
+Sign in with Google
+</button>
+
+<button style="
+width:100%;
+padding:10px;
+margin:6px 0;
+border:none;
+border-radius:20px;
+background:#1DB954;
+color:white;">
+Sign in with Email
+</button>
+
+<br>
+
+<button onclick="closeLogin()" style="
+margin-top:10px;
+background:none;
+border:none;
+color:#aaa;">
+Close
+</button>
+
+</div>
+
+<script>
+function toggleMenu() {
+    let sidebar = document.getElementById("sidebar");
+    if (sidebar.style.left === "0px") {
+        sidebar.style.left = "-220px";
+    } else {
+        sidebar.style.left = "0px";
+    }
+}
+
+function searchSong() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let songs = document.querySelectorAll(".song");
+
+    songs.forEach(song => {
+
+        let title = (song.getAttribute("data-title") || "").toLowerCase();
+        let artist = (song.getAttribute("data-artist") || "").toLowerCase();
+
+        if (input.trim() === "") {
+            song.style.display = "none";
+        } 
+        else if (title.includes(input) || artist.includes(input)) {
+            song.style.display = "block";
+        } 
+        else {
+            song.style.display = "none";
+        }
+    });
+}
+function openLogin(){
+    document.getElementById("loginBox").style.display = "block";
+}
+
+function closeLogin(){
+    document.getElementById("loginBox").style.display = "none";
+}
+</script>
+
+</body>
+</html>
